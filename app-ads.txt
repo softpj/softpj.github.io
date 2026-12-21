@@ -1,5 +1,6 @@
 google.com, pub-4954881019162756, DIRECT, f08c47fec0942fa0
 vungle.com, 6b08f61419724f55b8bef37f, DIRECT, c107d686becd2d77
+liftoff.ai, 6b08f61419724f55b8bef37f, DIRECT, c107d686becd2d77
 unity.com, 165661121, DIRECT, 96cabb5fbdde37a7
 # Unity Ads authorised resellers (from the Unity dashboard, 2026-11-29)
 adwmg.com, 159512, RESELLER, c9688a22012618e7
